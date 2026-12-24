@@ -4,8 +4,8 @@
 
 **Autor da ideia original:** GUSTAVO F.A. — **GuvTo**  
 **Versão da formulação publicada:** v1.2  
-**Versão da implementação Python:** 1.0  
-**Linguagem:** Python 3.9 ou superior  
+**Versão da implementação Python:** 3.12  
+**Linguagem:** Python 3.12 ou superior  
 **Dependências externas:** nenhuma — utiliza apenas a biblioteca padrão do Python.
 
 ---
@@ -158,7 +158,7 @@ Uma linha de investigação futura é estudar se os intervalos anteriores entre 
 
 ## 8. Requisitos
 
-- Python **3.9 ou superior**.
+- Python **3.12 ou superior**.
 - Nenhuma biblioteca de terceiros.
 - Um terminal ou ambiente capaz de executar arquivos Python.
 
